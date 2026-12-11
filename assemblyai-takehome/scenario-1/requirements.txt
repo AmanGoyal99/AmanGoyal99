@@ -1,2 +1,4 @@
 assemblyai>=1.10.15
-sounddevice  # only for `entity_eval.py record`
+# only for `entity_eval.py record`
+sounddevice
+numpy
