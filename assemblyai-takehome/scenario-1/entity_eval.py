@@ -1,6 +1,6 @@
 """Tiny entity-accuracy check: do key terms help on the words voice agents get wrong?
 
-Step 1, record yourself reading each phrase (needs a microphone):
+Step 1, record yourself reading each phrase (Enter to start, Enter to stop):
     python entity_eval.py record
 
 Step 2, transcribe every recording twice, without and with key terms, and score it:
@@ -13,6 +13,7 @@ import asyncio
 import os
 import re
 import sys
+import time
 import wave
 
 from assemblyai.streaming.v3 import (
@@ -23,7 +24,7 @@ from assemblyai.streaming.v3 import (
 )
 
 SAMPLE_RATE = 16000
-SECONDS_PER_PHRASE = 6
+MAX_SECONDS = 30  # longest a single recording can be
 AUDIO_DIR = "eval_audio"
 
 # (what to read aloud, the entity that must come out right)
@@ -52,17 +53,27 @@ def record() -> None:
     import sounddevice as sd  # only needed for recording
 
     os.makedirs(AUDIO_DIR, exist_ok=True)
-    for index, (phrase, _) in enumerate(PHRASES):
-        input(f'\n[{index + 1}/{len(PHRASES)}] Press Enter, then read aloud:  "{phrase}"')
-        frames = SECONDS_PER_PHRASE * SAMPLE_RATE
-        audio = sd.rec(frames, samplerate=SAMPLE_RATE, channels=1, dtype="int16")
-        sd.wait()  # blocks until the recording is finished
+    index = 0
+    while index < len(PHRASES):
+        phrase = PHRASES[index][0]
+        input(f'\n[{index + 1}/{len(PHRASES)}] Press Enter to START, then read:  "{phrase}"')
+        audio = sd.rec(MAX_SECONDS * SAMPLE_RATE, samplerate=SAMPLE_RATE, channels=1, dtype="int16")
+        started = time.monotonic()
+        input("  RECORDING... press Enter when you have finished speaking")
+        sd.stop()
+        audio = audio[: int((time.monotonic() - started) * SAMPLE_RATE)]
+
+        seconds = len(audio) / SAMPLE_RATE
+        if seconds < 1 or abs(audio).max() < 1000:  # too short, or the microphone heard nothing
+            print(f"  That was {seconds:.1f} s and very quiet. Let's redo this one.")
+            continue
         with wave.open(audio_path(index), "wb") as f:
             f.setnchannels(1)
             f.setsampwidth(2)  # 16-bit
             f.setframerate(SAMPLE_RATE)
             f.writeframes(audio.tobytes())
-        print("  saved")
+        print(f"  saved {seconds:.1f} s")
+        index += 1
 
 
 async def transcribe_all(keyterms: list[str]) -> list[str]:
@@ -92,9 +103,14 @@ async def transcribe_all(keyterms: list[str]) -> list[str]:
             for start in range(0, len(audio), chunk):
                 await stt.stream(audio[start : start + chunk])
                 await asyncio.sleep(0.1)  # real-time pace
+            # Half a second of silence, the pause a turn detector would wait for,
+            # so the last word is fully heard before we end the turn.
+            await stt.stream(b"\x00" * SAMPLE_RATE)
+            await asyncio.sleep(0.5)
             await stt.force_endpoint()
             turn = await asyncio.wait_for(finals.get(), timeout=15)
             transcripts.append(turn.transcript)
+            print(f"  {index + 1}/{len(PHRASES)}: {turn.transcript}")
     finally:
         await stt.disconnect(terminate=True)
     return transcripts
