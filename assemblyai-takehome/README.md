@@ -77,7 +77,17 @@ Limits: ten phrases, one speaker, laptop microphone instead of phone audio. It s
 
 ## How I used AI tools
 
-*[To complete before submitting.]*
+I used Claude Code throughout.
 
-- **Where they helped:** Claude Code read the AssemblyAI docs and Python SDK source, and drafted the reference code and the written deliverables.
-- **Where I stepped in:** *[your own account of what you changed, rejected or decided]*
+**Where it helped**
+
+- Reading AssemblyAI's docs and the Python SDK source, and pulling out the facts the guide depends on: manual mode, the new-sessions-per-minute limit, billing by session time.
+- Drafting the reference code, the accuracy check and the written deliverables.
+
+**Where I had to step in**
+
+- **Running it for real.** The AI's sandbox could not open WebSockets, so nothing was verified against the live API until I ran it on my machine.
+- **A wrong result.** The first accuracy run scored 0 out of 10. The cause was the recording script the AI wrote, which put the clips out of step with the phrases, not the model. I re-recorded with a fixed script before trusting any number.
+- **A hidden bug.** A crash on a 16.7 ms audio message showed that the reference code could also fail at random, because AssemblyAI rejects messages under 20 ms. Both scripts now pad the audio.
+- **Simplicity.** I asked for one short file I could explain line by line, instead of a larger framework-style example.
+- **Experience the AI did not have.** The per-call key terms recommendation, the turn-timing and spoken-text warnings, and the "I have been Cadence's customer" framing come from a voice agent I built and run.
