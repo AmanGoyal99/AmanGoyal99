@@ -38,14 +38,32 @@ On a free AssemblyAI account you can start 5 new sessions a minute, and each run
 
 ## A small accuracy check on hard entities
 
-Voice agents fail on names, addresses and numbers. `entity_eval.py` checks ten such phrases in my own voice, transcribed with and without key terms.
+Voice agents fail on names, addresses and numbers. `entity_eval.py` checks ten such phrases in my own voice, transcribed with and without key terms. This is the result of one run:
 
 ```bash
 python entity_eval.py record    # read ten phrases into your microphone
 python entity_eval.py run       # transcribe and score them
 ```
 
-Result: *[paste the table from `eval_results.md` here, with one sentence on what it shows]*
+| Entity | No key terms | With key terms |
+| - | - | - |
+| County Road 3S | ❌ The park is on County Road Three S. | ✅ The park is on County Road 3S. |
+| Farm to Market 1488 | ✅ I— it's just off Farm to Market 1488. | ✅ I— it's just off Farm to Market 1488. |
+| 936-555-0142 | ✅ My call number is 936-555-0142. | ✅ My call number is 936-555-0142. |
+| 14207 Kuykendahl | ❌ The address is 14207 Kai Kendall Road. | ✅ The address is 14207 Kuykendahl Road. |
+| Siobhan Nguyen | ✅ My name is Siobhan Nguyen. | ✅ My name is Siobhan Nguyen. |
+| Waxahachie | ✅ The lot is in Waxahachie, Texas. | ✅ The lot is in Waxahachie, Texas. |
+| Pecan Grove | ✅ It's the Pecan Grove Mobile Home Park. | ✅ It's the Pecan Grove Mobile Home Park. |
+| 3B, not 3D | ✅ I am in unit 3B, not 3D. | ✅ I am in unit 3B, not 3D. |
+| metoprolol | ✅ I take metoprolol every morning. | ✅ I take metoprolol every morning. |
+| j.okafor82@gmail.com | ❌ Email me at j.oka482@gmail.com. | ❌ Email me at j.oka482@gmail.com. |
+| **Correct** | **7/10** | **9/10** |
+
+What it shows:
+
+- **With no setup, the model got 7 of 10**, including the phone number, the medication and an uncommon name.
+- **Seven key terms took it to 9 of 10.** They fixed an unusual street name ("Kai Kendall" to "Kuykendahl") and made "Three S" come out as "3S", which was heard correctly but written differently.
+- **The email address was wrong both times.** Key terms do not help there. An agent should read an email or number back and ask the caller to confirm it.
 
 Limits: ten phrases, one speaker, laptop microphone instead of phone audio. It shows the method I would run on a partner's own calls. It is not a benchmark.
 
