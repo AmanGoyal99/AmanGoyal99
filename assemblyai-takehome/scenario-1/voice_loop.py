@@ -81,6 +81,8 @@ async def transcribe(audio: bytes) -> TurnEvent:
         # Send audio at real-time pace, as it would arrive from a live call. The
         # trailing half second of silence is the pause Relay's VAD would hear.
         audio += MULAW_SILENCE * (SAMPLE_RATE // 2)
+        # Pad to a whole chunk: STT rejects messages shorter than 20 ms.
+        audio += MULAW_SILENCE * (-len(audio) % CHUNK_BYTES)
         for start in range(0, len(audio), CHUNK_BYTES):
             await stt.stream(audio[start : start + CHUNK_BYTES])
             await asyncio.sleep(CHUNK_BYTES / SAMPLE_RATE)

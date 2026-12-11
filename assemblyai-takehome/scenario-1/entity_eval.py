@@ -100,13 +100,13 @@ async def transcribe_all(keyterms: list[str]) -> list[str]:
             with wave.open(audio_path(index), "rb") as f:
                 audio = f.readframes(f.getnframes())
             chunk = SAMPLE_RATE * 2 // 10  # 100 ms of 16-bit audio
+            # Add half a second of silence, the pause a turn detector would wait for,
+            # then pad to a whole chunk: STT rejects messages shorter than 20 ms.
+            audio += b"\x00" * SAMPLE_RATE
+            audio += b"\x00" * (-len(audio) % chunk)
             for start in range(0, len(audio), chunk):
                 await stt.stream(audio[start : start + chunk])
                 await asyncio.sleep(0.1)  # real-time pace
-            # Half a second of silence, the pause a turn detector would wait for,
-            # so the last word is fully heard before we end the turn.
-            await stt.stream(b"\x00" * SAMPLE_RATE)
-            await asyncio.sleep(0.5)
             await stt.force_endpoint()
             turn = await asyncio.wait_for(finals.get(), timeout=15)
             transcripts.append(turn.transcript)
