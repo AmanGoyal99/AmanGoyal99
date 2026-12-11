@@ -2,6 +2,8 @@
 
 **Where we are:** 12% of Cadence's STT minutes (about 40K hours a month). Deepgram has 70% because it is the default, and nobody has revisited that.
 
+**Why I think this works:** I have been Cadence's customer. I built a voice agent on a platform like Cadence, stayed on the default speech-to-text provider because it was the default and fit the budget, and my agent misheard street names and numbers on phone audio. Nobody showed me evidence that another provider would do better on my calls. That is the gap this plan closes.
+
 **The bet:** Cadence's customers complain that agents get phone numbers, names and medication names wrong. Cadence now pays for STT itself through bundled inference. If we prove on Cadence's own calls that we fix that complaint, and make the bundle cheaper to run, the default becomes a product decision in our favour. The head of product owns that decision, and I have no relationship there yet, so I earn the introduction with evidence first.
 
 | | Days 1–30: get the evidence | Days 31–60: win one segment | Days 61–90: become the default |

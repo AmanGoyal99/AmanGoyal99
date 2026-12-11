@@ -55,7 +55,7 @@ caller ◄── Relay ◄── AssemblyAI TTS ◄── reply text ◄──�
 - Both audio paths (Twilio mu-law, WebRTC).
 - Three user settings:
   - **Language:** auto (default), English, or Spanish.
-  - **Key terms** (`keyterms_prompt`): up to 100 terms of 50 characters or less each, for names, brands and product words. Start with none and add only what the model gets wrong.
+  - **Key terms** (`keyterms_prompt`): up to 100 terms of 50 characters or less each, for names, brands and product words. Start with none and add only what the model gets wrong. Let customers fill this per call from their own records, not only as one fixed list. On a voice agent I run for a real estate client, the list is built for each call from the street, city and property name on file for that caller, and that is what fixed misheard addresses.
   - **Voice** (`voice_id`): a short list of English and Spanish voices.
 - Error handling and backoff (see [Things that will bite you](#things-that-will-bite-you)).
 - Per-customer metering (decision 6).
@@ -88,6 +88,8 @@ I will join a daily 15-minute check-in for both weeks and review the adapter pul
 - **A TTS session closes after 120 seconds with no messages.** Send `KeepAlive` while a caller is on hold or talking for a long time. It also has a 1-hour maximum, so reconnect on calls longer than that.
 - **Barge-in needs two steps on Twilio.** Send `Cancel` to TTS, and send Twilio a `clear` message to drop audio it has already buffered.
 - **Send finals to your LLM, not partials.** Partials are revised as more audio arrives. In my test run a partial read `415-555-5555` before the final corrected it to `415-555-0134`. If your turn detector fires in the middle of a phone number, you get the wrong number.
+- **Do not end turns too quickly.** On my own agent, a 300 ms end-of-turn timer dropped one-word answers like a quick "hello". Check your turn detector against short answers before launch.
+- **Test what the caller hears, not the text you sent.** TTS reads symbols and numbers its own way. On my agent a dash made two phrases run together, and it shipped for five days because the tests checked the written text. Listen to every scripted line once.
 - **In manual mode, ignore empty finals.** If `ForceEndpoint` arrives when nobody has spoken, you get a final with an empty transcript.
 - **Manual mode has a safety net.** If your detector never fires, the turn ends after 10 seconds of silence (`max_turn_silence`) or 60 seconds of speech.
 

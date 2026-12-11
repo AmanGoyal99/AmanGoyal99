@@ -8,6 +8,7 @@ Aman Goyal
 | - | - | - |
 | 1. Onboarding Relay | Integration guide for Relay's engineers | [scenario-1/INTEGRATION_GUIDE.md](scenario-1/INTEGRATION_GUIDE.md) |
 | | Reference implementation: streaming STT + TTS | [scenario-1/voice_loop.py](scenario-1/voice_loop.py) |
+| | Small entity-accuracy check | [scenario-1/entity_eval.py](scenario-1/entity_eval.py) |
 | 2. Becoming Cadence's default | 90-day plan, one page | [scenario-2/1-90-day-plan.md](scenario-2/1-90-day-plan.md) |
 | | Proposal for Cadence's head of product | [scenario-2/2-proposal-for-head-of-product.md](scenario-2/2-proposal-for-head-of-product.md) |
 | | First outreach message | [scenario-2/3-first-outreach.md](scenario-2/3-first-outreach.md) |
@@ -32,6 +33,21 @@ It simulates one turn of a phone call, with no microphone or Twilio account:
 4. A stubbed LLM reply is spoken by AssemblyAI TTS in the language the caller used.
 
 It prints the transcript and saves `caller.wav` and `reply.wav` so you can hear both sides.
+
+On a free AssemblyAI account you can start 5 new sessions a minute, and each run uses 3, so wait a minute between repeated runs.
+
+## A small accuracy check on hard entities
+
+Voice agents fail on names, addresses and numbers. `entity_eval.py` checks ten such phrases in my own voice, transcribed with and without key terms.
+
+```bash
+python entity_eval.py record    # read ten phrases into your microphone
+python entity_eval.py run       # transcribe and score them
+```
+
+Result: *[paste the table from `eval_results.md` here, with one sentence on what it shows]*
+
+Limits: ten phrases, one speaker, laptop microphone instead of phone audio. It shows the method I would run on a partner's own calls. It is not a benchmark.
 
 ## Design choices in the code
 
