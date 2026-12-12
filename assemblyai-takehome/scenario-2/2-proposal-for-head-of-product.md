@@ -17,12 +17,12 @@ Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-Engli
 | What we found | Why it matters | The opportunity |
 | - | - | - |
 | **Customers blame their prompts, not the transcript.** 18 of the 41 entity threads are filed as agent or prompt problems, such as "agent booked the wrong callback number". | Builders spend days rewriting prompts for an error that happens before the prompt runs. They do not know transcription is the cause. | Fix it at the transcript and these customers stop losing days on a problem they cannot see. |
-| **Most wrong phone numbers come from one pattern.** In 7 of 10 cases the caller paused while reading the number and the turn ended early. | The agent replies to half a number. Callers repeat themselves or hang up. | A model that keeps the turn open while a number is being read removes most of these errors. |
-| **9 in 10 healthcare agents have no key terms set.** Cadence already holds each customer's medication lists, clinic names and patient names. | Customers do not know the setting exists, so medication names are guessed. | Cadence can fill key terms for every call from data it already has. No work for the customer. |
-| **1 in 4 calls on Spanish agents includes English as well.** Entity errors on those calls are 19%, against 8% on single-language calls. | Agents are set to one language, so anything said in the other language is transcribed badly. | A model that follows the caller between languages needs no setting at all. |
+| **Most wrong phone numbers come from one pattern.** In 7 of 10 cases the caller paused while reading the number and the turn ended early. | The agent replies to half a number. Callers repeat themselves or hang up. | AssemblyAI-STT-3.7-Realtime-Agent keeps the turn open while a caller reads a number, which removes most of these errors. |
+| **9 in 10 healthcare agents have no key terms set.** Cadence already holds each customer's medication lists, clinic names and patient names. | Customers do not know the setting exists, so medication names are guessed. | Cadence fills AssemblyAI-STT-3.7-Realtime-Agent's key terms for every call from data it already has. No work for the customer. |
+| **1 in 4 calls on Spanish agents includes English as well.** Entity errors on those calls are 19%, against 8% on single-language calls. | Agents are set to one language, so anything said in the other language is transcribed badly. | AssemblyAI-STT-3.7-Realtime-Agent follows the caller between 32 languages with no setting at all. |
 | **38% of healthcare agents never go live.** Failed test calls on names and medications are the most common reason in support tickets. | Cadence pays to acquire these customers and loses them before their first production call. | Every agent that passes its test calls becomes a paying, live agent. |
 
-**The test result:** on the same 500 calls, AssemblyAI cut calls with an entity error by more than half.
+**The test result:** on the same 500 calls, AssemblyAI-STT-3.7-Realtime-Agent cut calls with an entity error by more than half.
 
 ## Where we can take Cadence
 
@@ -43,7 +43,7 @@ flowchart LR
 ### Days 31–60: entity errors fall from 11% to 5% of calls
 
 - **Result:** half as many wrong phone numbers, names and medication names for healthcare and non-English customers, and half as many complaints about them.
-- **How:** AssemblyAI becomes the default for new healthcare and non-English agents. Key terms are filled from each customer's own data, and Medical Mode is on for healthcare. Existing agents and the provider dropdown stay as they are.
+- **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for new healthcare and non-English agents. Key terms are filled from each customer's own data, and Medical Mode is on for healthcare. Existing agents and the provider dropdown stay as they are.
 
 ### Days 61–90: 75% of new healthcare agents go live, up from 62%
 
@@ -53,7 +53,7 @@ flowchart LR
 ### Month 6: half the entity errors for all 2,000 Cadence customers
 
 - **Result:** every new agent on Cadence starts with the accuracy the first 60 days proved, and Cadence's cost per bundled minute falls as volume grows.
-- **How:** AssemblyAI becomes the default for all new agents, with volume discount tiers and revenue share.
+- **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for all new agents, with volume discount tiers and revenue share.
 
 ## Others who made this change
 
