@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Demo video placeholder" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="758" height="298" rx="14" fill="#1D1B16"/>
+  <circle cx="380" cy="120" r="46" fill="#ffffff"/>
+  <path d="M366,96 L366,144 L406,120 Z" fill="#1D1B16"/>
+  <text x="380" y="210" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Demo video: 10-minute walkthrough</text>
+  <text x="380" y="240" font-size="15" fill="#C7C3B2" text-anchor="middle">Live run of the code, then the thinking behind both scenarios</text>
+</svg>
