@@ -42,7 +42,7 @@ Your default STT provider was chosen at launch and has not been reviewed since. 
 | - | - | - |
 | [Super](https://www.assemblyai.com/customers/super), a voice agent platform for real estate | Switched its phone agents to our streaming model for key term accuracy on names, addresses and contact details | About 30% lower STT cost. Integrated in about a day. |
 | [Siro](https://www.assemblyai.com/customers/siro-customer-story), sales coaching | Replaced a legacy STT provider after support tickets built up and customers churned | 90% fewer customer complaints and support tickets |
-| [CallRail](https://www.assemblyai.com/customers/callrail-customer-story), call tracking | Moved its call transcription to AssemblyAI | Accuracy up by as much as 23%. Customers using its conversation intelligence product doubled. |
+| [CallRail](https://www.assemblyai.com/customers/callrail-customer-story), call tracking | Built its call transcription on AssemblyAI | Accuracy up by as much as 23%. Customers using its conversation intelligence product doubled. |
 
 ## The test
 
