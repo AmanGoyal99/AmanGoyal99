@@ -13,7 +13,7 @@ Aman Goyal
 | | Proposal for Cadence's head of product | [scenario-2/2-proposal-for-head-of-product.md](scenario-2/2-proposal-for-head-of-product.md) |
 | | First outreach message | [scenario-2/3-first-outreach.md](scenario-2/3-first-outreach.md) |
 
-The proposal is written as it would be sent in week 4, after a month of research with Cadence. Cadence is fictional, so the research findings, targets and revenue figures in it are illustrative. That covers the Discord thread counts, the 500-call test and its error rates, the key term, language and go-live figures, and the assumptions behind the revenue numbers (300 new healthcare agents a month, $1,500 a month per live agent, STT cost at list price). The customer results from Super, Siro and CallRail are real and linked.
+The proposal is written as it would be sent in week 4, after a month of research with Cadence. Cadence is fictional, so the research findings, targets and revenue figures in it are illustrative. The Discord thread counts in the first outreach are the same illustrative figures. That covers the Discord thread counts, the 500-call test and its error rates, the key term, language and go-live figures, and the assumptions behind the revenue numbers (300 new healthcare agents a month, $1,500 a month per live agent, STT cost at list price). The customer results from Super, Siro and CallRail are real and linked.
 
 Video walkthrough: *[link]*
 
