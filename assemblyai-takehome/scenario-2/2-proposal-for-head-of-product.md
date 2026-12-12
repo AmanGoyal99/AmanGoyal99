@@ -77,7 +77,7 @@ Cadence ships our models within two weeks of release. With early access, Cadence
 
 ## Reach on LinkedIn
 
-I write on [LinkedIn](https://www.linkedin.com/in/amangoyal99/) for more than 25,000 followers, mostly founders and tech professionals, and I regularly publish evals, results and case studies there. Startups choosing their voice stack contact me through those posts.
+I write on [LinkedIn](https://www.linkedin.com/in/amangoyal99/) for more than 25,000 followers, mostly founders and tech professionals, and I regularly publish evals, results and case studies there. My posts get at least 3 million impressions a year. Startups choosing their voice stack contact me through those posts.
 
 For Cadence, that means the trial results and the joint case study go out to that audience in days 61–90, and I keep posting about what Cadence's healthcare and non-English customers build through month 6. I will also work with Cadence's growth team on LinkedIn content for the hackathon and for each model launch.
 
