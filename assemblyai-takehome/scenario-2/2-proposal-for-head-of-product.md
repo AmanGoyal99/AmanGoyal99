@@ -4,38 +4,54 @@
 
 Healthcare and non-English customers are Cadence's fastest-growing segments, and they are the ones hit hardest by transcription errors.
 
-- **41 of the 64** transcription threads in Cadence's Discord over the last 90 days are about phone numbers, names or medication names.
-- **27 of those 41** come from healthcare or non-English builders.
-- On 500 of Cadence's own healthcare and non-English calls, the current default gets at least one of these wrong on **11% of calls**.
-- Cadence's solutions team raised transcription accuracy as a concern on **6 healthcare deals** last quarter.
+- **11% of calls** on these agents have a wrong phone number, name or medication name.
+- **38% of healthcare agents** that customers create never go live.
+- **41 of the 64** transcription threads in Cadence's Discord over the last 90 days are about these errors.
 
-A wrong phone number is a missed callback. A wrong medication name is a call a healthcare customer cannot trust. With bundled inference, these errors now count against Cadence, not against a provider the customer picked.
+With bundled inference, these errors now count against Cadence, not against a provider the customer picked.
 
-## What we did in the last 30 days
+## What our research found
 
-| What we did | What it showed |
-| - | - |
-| Read 90 days of Cadence's Discord | Entity errors are the top transcription complaint, mostly from two segments |
-| Spoke with Cadence's model ecosystem lead and integration engineer | Key terms and medical settings are not in use on the default path today |
-| Spoke with a product manager and the growth team | Healthcare and non-English are the fastest-growing segments, and the hardest to keep |
-| Spoke with the solutions team | Accuracy comes up on healthcare deals and they have no tested answer |
-| Ran AssemblyAI and the current default on the same 500 Cadence calls | Calls with an entity error: **11%** with the current default, **5%** with AssemblyAI |
+Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-English calls run through both AssemblyAI and the current default, agent configuration and usage data, and conversations with the solutions and growth teams.
+
+| What we found | Why it matters | The opportunity |
+| - | - | - |
+| **Customers blame their prompts, not the transcript.** 18 of the 41 entity threads are filed as agent or prompt problems, such as "agent booked the wrong callback number". | Builders spend days rewriting prompts for an error that happens before the prompt runs. They do not know transcription is the cause. | Fix it at the transcript and these customers stop losing days on a problem they cannot see. |
+| **Most wrong phone numbers come from one pattern.** In 7 of 10 cases the caller paused while reading the number and the turn ended early. | The agent replies to half a number. Callers repeat themselves or hang up. | A model that keeps the turn open while a number is being read removes most of these errors. |
+| **9 in 10 healthcare agents have no key terms set.** Cadence already holds each customer's medication lists, clinic names and patient names. | Customers do not know the setting exists, so medication names are guessed. | Cadence can fill key terms for every call from data it already has. No work for the customer. |
+| **1 in 4 calls on Spanish agents includes English as well.** Entity errors on those calls are 19%, against 8% on single-language calls. | Agents are set to one language, so anything said in the other language is transcribed badly. | A model that follows the caller between languages needs no setting at all. |
+| **38% of healthcare agents never go live.** Failed test calls on names and medications are the most common reason in support tickets. | Cadence pays to acquire these customers and loses them before their first production call. | Every agent that passes its test calls becomes a paying, live agent. |
+
+**The test result:** on the same 500 calls, AssemblyAI cut calls with an entity error by more than half.
+
+```mermaid
+xychart-beta
+    title "Calls with a wrong phone number, name or medication name"
+    x-axis ["Current default", "AssemblyAI"]
+    y-axis "% of calls" 0 --> 12
+    bar [11, 5]
+```
 
 ## Where we can take Cadence
 
-### Days 31–60: half as many entity errors for healthcare and non-English customers
+```mermaid
+flowchart LR
+    A["<b>Days 31–60</b><br/>Entity errors<br/>11% → 5%"] --> B["<b>Days 61–90</b><br/>Healthcare agents live<br/>62% → 75%"] --> C["<b>Month 6</b><br/>Half the entity errors<br/>for all 2,000 customers"]
+```
 
-- **Result:** calls with a wrong phone number, name or medication name fall from 11% to 5%. Complaints from these customers fall by half.
-- **How:** AssemblyAI becomes the default for new healthcare and non-English agents, with key terms and Medical Mode switched on. Existing agents and the provider dropdown stay as they are.
+### Days 31–60: entity errors fall from 11% to 5% of calls
 
-### Days 61–90: 20% more new healthcare and non-English agents each month
+- **Result:** half as many wrong phone numbers, names and medication names for healthcare and non-English customers, and half as many complaints about them.
+- **How:** AssemblyAI becomes the default for new healthcare and non-English agents. Key terms are filled from each customer's own data, and Medical Mode is on for healthcare. Existing agents and the provider dropdown stay as they are.
 
-- **Result:** Cadence wins more of these customers because it can show a tested accuracy number that other platforms cannot.
-- **How:** a joint case study on the trial, a hackathon with Cadence's growth team for healthcare and non-English builders, and our engineer on the solutions team's enterprise calls.
+### Days 61–90: 75% of new healthcare agents go live, up from 62%
 
-### After day 90: the same accuracy for every Cadence customer
+- **Result:** 20% more live healthcare agents from the same number of sign-ups.
+- **How:** agents pass their test calls on names and medications the first time. A joint case study and a hackathon with Cadence's growth team bring more healthcare and non-English builders in, and our engineer joins the solutions team's enterprise calls.
 
-- **Result:** every new agent starts with the accuracy the trial proved, and Cadence's cost per bundled minute falls as volume grows.
+### Month 6: half the entity errors for all 2,000 Cadence customers
+
+- **Result:** every new agent on Cadence starts with the accuracy the first 60 days proved, and Cadence's cost per bundled minute falls as volume grows.
 - **How:** AssemblyAI becomes the default for all new agents, with volume discount tiers and revenue share.
 
 ## Others who made this change
@@ -48,4 +64,4 @@ A wrong phone number is a missed callback. A wrong medication name is a call a h
 
 ## Next step
 
-Could we take 30 minutes next week to walk through the test results with Cadence's model ecosystem lead and talk about starting on day 31?
+A 30-minute call next week with Cadence's model ecosystem lead to walk through the 500-call test and set day 31 as the start date. I will send times on Monday.
