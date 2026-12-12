@@ -24,15 +24,16 @@ Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-Engli
 
 **The test result:** on the same 500 calls, AssemblyAI cut calls with an entity error by more than half.
 
-```mermaid
-xychart-beta
-    title "Calls with a wrong phone number, name or medication name"
-    x-axis ["Current default", "AssemblyAI"]
-    y-axis "% of calls" 0 --> 12
-    bar [11, 5]
-```
-
 ## Where we can take Cadence
+
+```mermaid
+%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
+xychart-beta
+    title "New healthcare agents that go live"
+    x-axis ["Today", "Day 60", "Day 90"]
+    y-axis "% of agents created" 50 --> 80
+    line [62, 68, 75]
+```
 
 ```mermaid
 flowchart LR
