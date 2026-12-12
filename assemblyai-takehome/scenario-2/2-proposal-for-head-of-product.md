@@ -26,11 +26,11 @@ Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-Engli
 
 ## Where we can take Cadence
 
-![New healthcare agents that go live: 62% today, 68% at day 60, 75% at day 90](go-live-journey.svg)
+![New monthly revenue for Cadence from healthcare agents that go live: $0 today, $27K at day 60, $86K at day 90, $261K at month 6](go-live-journey.svg)
 
 ```mermaid
 flowchart LR
-    A["<b>Days 31–60</b><br/>Entity errors<br/>11% → 5%"] --> B["<b>Days 61–90</b><br/>39 more live agents a month<br/>$58K new monthly revenue"] --> C["<b>Month 6</b><br/>About $3M a year<br/>in revenue and margin"]
+    A["<b>Days 31–60</b><br/>Entity errors<br/>11% → 5%"] --> B["<b>Days 61–90</b><br/>39 more live agents a month<br/>$58K new monthly revenue"] --> C["<b>Month 6</b><br/>About $3.5M a year<br/>in revenue and margin"]
 ```
 
 ### Days 31–60: entity errors fall from 11% to 5% of calls
@@ -45,14 +45,14 @@ An agent goes live when the customer moves it from test calls to real calls. Tha
 - **Result:** 75% of new healthcare agents go live, up from 62%. On 300 new healthcare agents a month that is 225 live agents, up from 186. At $1,500 a month per live agent, each month adds $58K of monthly revenue that Cadence does not get today.
 - **How:** agents pass their test calls on names and medications the first time. A joint case study and a hackathon with Cadence's growth team bring more healthcare and non-English builders in, and our engineer joins the solutions team's enterprise calls.
 
-### Month 6: about $3M a year in new revenue and margin
+### Month 6: about $3.5M a year in new revenue and margin
 
 - **Result:** every new agent on Cadence, in every segment, starts with half the entity errors.
 - **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for all new agents, with volume discount tiers and revenue share.
 
-| Where the $3M comes from | A year |
+| Where the $3.5M comes from | A year |
 | - | - |
-| About 150 more live healthcare agents by month 6, at $1,500 a month each | $2.7M in revenue |
+| 174 more live healthcare agents by month 6, at $1,500 a month each | $3.1M in revenue |
 | About 30% lower STT cost on the 233K hours a month the default carries | $0.4M in margin |
 
 ## Others who made this change

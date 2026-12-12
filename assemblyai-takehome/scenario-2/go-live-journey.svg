@@ -1,35 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="New healthcare agents that go live: 62% today, 68% target at day 60, 75% target at day 90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" role="img" aria-label="New monthly revenue for Cadence from healthcare agents that go live: $0 today, $27K at day 60, $86K at day 90, $261K at month 6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <defs>
     <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#2563eb" stop-opacity="0.28"/>
       <stop offset="1" stop-color="#2563eb" stop-opacity="0.02"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="758" height="398" rx="14" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="36" y="46" font-size="20" font-weight="700" fill="#111827">New healthcare agents that go live</text>
-  <text x="36" y="70" font-size="13" fill="#6b7280">Share of agents created that reach production. Today, and the targets for day 60 and day 90.</text>
+  <rect x="1" y="1" width="758" height="408" rx="14" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="36" y="46" font-size="20" font-weight="700" fill="#111827">New monthly revenue for Cadence</text>
+  <text x="36" y="70" font-size="13" fill="#6b7280">From healthcare agents that go live and would not have on today's path. Targets, at $1,500 a month per live agent.</text>
 
   <line x1="60" y1="310" x2="700" y2="310" stroke="#e5e7eb" stroke-width="1"/>
-  <line x1="120" y1="258" x2="120" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
-  <line x1="380" y1="213" x2="380" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
-  <line x1="640" y1="160" x2="640" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="280" y1="301" x2="280" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="370" y1="265" x2="370" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="640" y1="158" x2="640" y2="310" stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3 4"/>
 
-  <path d="M120,250 L380,205 L640,152 L640,310 L120,310 Z" fill="url(#fill)"/>
-  <path d="M120,250 L380,205 L640,152" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100,310 L280,293 L370,257 L640,150 L640,310 Z" fill="url(#fill)"/>
+  <path d="M100,310 L280,293 L370,257 L640,150" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
-  <circle cx="120" cy="250" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
-  <circle cx="380" cy="205" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
-  <circle cx="640" cy="152" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="100" cy="310" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="280" cy="293" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="370" cy="257" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="640" cy="150" r="9" fill="#2563eb" stroke="#ffffff" stroke-width="3"/>
 
-  <text x="120" y="228" font-size="26" font-weight="700" fill="#111827" text-anchor="middle">62%</text>
-  <text x="380" y="183" font-size="26" font-weight="700" fill="#111827" text-anchor="middle">68%</text>
-  <text x="640" y="126" font-size="32" font-weight="700" fill="#111827" text-anchor="middle">75%</text>
+  <text x="100" y="290" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">$0</text>
+  <text x="280" y="272" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">$27K</text>
+  <text x="370" y="236" font-size="22" font-weight="700" fill="#111827" text-anchor="middle">$86K</text>
+  <text x="640" y="124" font-size="32" font-weight="700" fill="#111827" text-anchor="middle">$261K</text>
 
-  <text x="120" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Today</text>
-  <text x="120" y="356" font-size="12" fill="#6b7280" text-anchor="middle">Current default</text>
-  <text x="380" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Day 60</text>
-  <text x="380" y="356" font-size="12" fill="#6b7280" text-anchor="middle">Entity errors down from 11% to 5%</text>
-  <text x="640" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Day 90</text>
-  <text x="640" y="356" font-size="12" fill="#6b7280" text-anchor="middle">39 more live agents a month</text>
-  <text x="640" y="372" font-size="12" fill="#6b7280" text-anchor="middle">$58K new monthly revenue</text>
+  <text x="100" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Today</text>
+  <text x="100" y="356" font-size="12" fill="#6b7280" text-anchor="middle">62% go live</text>
+  <text x="280" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Day 60</text>
+  <text x="280" y="356" font-size="12" fill="#6b7280" text-anchor="middle">68% go live</text>
+  <text x="370" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Day 90</text>
+  <text x="370" y="356" font-size="12" fill="#6b7280" text-anchor="middle">75% go live</text>
+  <text x="640" y="336" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Month 6</text>
+  <text x="640" y="356" font-size="12" fill="#6b7280" text-anchor="middle">174 more live agents</text>
+  <text x="640" y="372" font-size="12" fill="#6b7280" text-anchor="middle">$3.1M a year</text>
 </svg>
