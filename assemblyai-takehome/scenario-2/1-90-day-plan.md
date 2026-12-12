@@ -36,12 +36,28 @@ Three AssemblyAI customers have published results from the same kind of change:
 
 ## The three phases
 
-| | Days 1–30 | Days 31–60 | Days 61–90 |
-| - | - | - | - |
-| **Goal** | **Evidence strong enough to win a trial.** | **Prove it in production.** | **Keep the default for healthcare and non-English, and open the decision on all new agents.** |
-| **Who** | Model ecosystem lead, integration engineer, a product manager, solutions team, growth team. Head of product in week 4. | Head of product, solutions team, growth team. | Head of product, growth team, marketing, Cadence's developer community. |
-| **What we do** | Test AssemblyAI against Deepgram on Cadence's own healthcare and non-English calls: phone numbers, names, medication names. Learn from solutions and growth which deals and segments are lost to transcription errors. Present the results to the head of product. | Run the trial: AssemblyAI is the default for new healthcare and non-English agents. Review the numbers with Cadence every week. Solutions team recommends AssemblyAI on those deals. | Present the trial results and a six-month roadmap. Run a joint hackathon for healthcare and non-English builders with the growth team. Publish a case study. |
-| **What we offer** | We do the testing. A tuned configuration (key terms, Medical Mode, language settings). Early access to upcoming models. | Volume discount tiers and revenue share, tied to our share of bundled minutes. A one-page guide for the solutions team. Our engineer on their enterprise calls. | Co-marketing budget and support for the hackathon and the case study. Same-day launches of new models. |
-| **Done when** | The head of product agrees to the trial, and it starts on day 31. | Entity-error complaints in the Discord fall for trial customers. Solutions team recommends us on at least 3 deals. | Cadence keeps AssemblyAI as the default for new healthcare and non-English agents. Cadence sends us 60K hours a month. The head of product has a date to decide on the default for all new agents. |
+```mermaid
+flowchart LR
+    A["<b>Days 1–30</b><br/>Evidence"] --> B["<b>Days 31–60</b><br/>Trial"] --> C["<b>Days 61–90</b><br/>Segment default"] --> D["<b>Month 6</b><br/>Default for all new agents"]
+```
 
-The trial only starts if the evidence from days 1–30 shows AssemblyAI is better on these calls.
+### Days 1–30: evidence strong enough to win a trial
+
+- **Who:** model ecosystem lead, integration engineer, a product manager, solutions team, growth team. Head of product in week 4.
+- **We do:** test AssemblyAI against Deepgram on Cadence's own healthcare and non-English calls (phone numbers, names, medication names). Ask solutions and growth which deals and segments they lose to transcription errors.
+- **We offer:** we do the testing. A tuned configuration. Early access to upcoming models.
+- **Done when:** the head of product agrees to the trial, starting day 31.
+
+### Days 31–60: prove it in production
+
+- **Who:** head of product, solutions team, growth team.
+- **We do:** run the trial with AssemblyAI as the default for new healthcare and non-English agents. Review the numbers with Cadence every week.
+- **We offer:** volume discount tiers and revenue share. A one-page guide for the solutions team. Our engineer on their enterprise calls.
+- **Done when:** entity-error complaints in the Discord fall for trial customers, and the solutions team recommends us on at least 3 deals.
+
+### Days 61–90: make the segment default permanent
+
+- **Who:** head of product, growth team, marketing, Cadence's developer community.
+- **We do:** present the trial results and the six-month proposal for all new agents. Run a joint hackathon for healthcare and non-English builders with the growth team. Publish a case study.
+- **We offer:** co-marketing budget. Same-day launches of new models.
+- **Done when:** AssemblyAI stays the default for new healthcare and non-English agents, and Cadence sends us 60K hours a month.
