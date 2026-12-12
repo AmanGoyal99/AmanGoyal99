@@ -36,6 +36,14 @@ Your default STT provider was chosen at launch and has not been reviewed since. 
 - Co-marketing: a joint case study, a launch announcement, and a joint hackathon for builders in healthcare and non-English markets.
 - A named engineer (me) for your solutions team on enterprise deals.
 
+## Others who made this change
+
+| Company | What they did | Result |
+| - | - | - |
+| [Super](https://www.assemblyai.com/customers/super), a voice agent platform for real estate | Switched its phone agents to our streaming model for key term accuracy on names, addresses and contact details | About 30% lower STT cost. Integrated in about a day. |
+| [Siro](https://www.assemblyai.com/customers/siro-customer-story), sales coaching | Replaced a legacy STT provider after support tickets built up and customers churned | 90% fewer customer complaints and support tickets |
+| [CallRail](https://www.assemblyai.com/customers/callrail-customer-story), call tracking | Moved its call transcription to AssemblyAI | Accuracy up by as much as 23%. Customers using its conversation intelligence product doubled. |
+
 ## The test
 
 | | |
