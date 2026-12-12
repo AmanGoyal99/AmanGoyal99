@@ -30,7 +30,7 @@ Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-Engli
 
 ```mermaid
 flowchart LR
-    A["<b>Days 31–60</b><br/>Entity errors<br/>11% → 5%"] --> B["<b>Days 61–90</b><br/>Healthcare agents live<br/>62% → 75%"] --> C["<b>Month 6</b><br/>Half the entity errors<br/>for all 2,000 customers"]
+    A["<b>Days 31–60</b><br/>Entity errors<br/>11% → 5%"] --> B["<b>Days 61–90</b><br/>39 more live agents a month<br/>$58K new monthly revenue"] --> C["<b>Month 6</b><br/>About $3M a year<br/>in revenue and margin"]
 ```
 
 ### Days 31–60: entity errors fall from 11% to 5% of calls
@@ -38,15 +38,22 @@ flowchart LR
 - **Result:** half as many wrong phone numbers, names and medication names for healthcare and non-English customers, and half as many complaints about them.
 - **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for new healthcare and non-English agents. Key terms are filled from each customer's own data, and Medical Mode is on for healthcare. Existing agents and the provider dropdown stay as they are.
 
-### Days 61–90: 75% of new healthcare agents go live, up from 62%
+### Days 61–90: 39 more live healthcare agents every month, worth $58K in new monthly revenue
 
-- **Result:** 20% more live healthcare agents from the same number of sign-ups.
+An agent goes live when the customer moves it from test calls to real calls. That is when Cadence starts earning usage revenue from it.
+
+- **Result:** 75% of new healthcare agents go live, up from 62%. On 300 new healthcare agents a month that is 225 live agents, up from 186. At $1,500 a month per live agent, each month adds $58K of monthly revenue that Cadence does not get today.
 - **How:** agents pass their test calls on names and medications the first time. A joint case study and a hackathon with Cadence's growth team bring more healthcare and non-English builders in, and our engineer joins the solutions team's enterprise calls.
 
-### Month 6: half the entity errors for all 2,000 Cadence customers
+### Month 6: about $3M a year in new revenue and margin
 
-- **Result:** every new agent on Cadence starts with the accuracy the first 60 days proved, and Cadence's cost per bundled minute falls as volume grows.
+- **Result:** every new agent on Cadence, in every segment, starts with half the entity errors.
 - **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for all new agents, with volume discount tiers and revenue share.
+
+| Where the $3M comes from | A year |
+| - | - |
+| About 150 more live healthcare agents by month 6, at $1,500 a month each | $2.7M in revenue |
+| About 30% lower STT cost on the 233K hours a month the default carries | $0.4M in margin |
 
 ## Others who made this change
 
