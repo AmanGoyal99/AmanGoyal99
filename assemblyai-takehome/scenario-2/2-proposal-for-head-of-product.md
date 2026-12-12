@@ -1,45 +1,42 @@
-# Growing Cadence faster in healthcare and non-English markets
-
-**For:** Cadence's head of product
-**From:** Aman Goyal, AssemblyAI
-**Sent:** week 4, after the research below
-
-*Figures in [brackets] come from the days 1–30 work with Cadence's team and are filled in before this is sent.*
+# Making Cadence the best voice agent platform for healthcare and non-English markets
 
 ## The problem today
 
-Healthcare and non-English customers are your fastest-growing segments, and they are the ones hit hardest by transcription errors.
+Healthcare and non-English customers are Cadence's fastest-growing segments, and they are the ones hit hardest by transcription errors.
 
-- The most repeated complaint in your Discord is agents getting phone numbers, names and medication names wrong.
-- A wrong phone number means a missed callback. A wrong medication name means a call a healthcare customer cannot trust.
-- With bundled inference, these errors are now Cadence's quality problem, not the customer's choice of provider.
+- **41 of the 64** transcription threads in Cadence's Discord over the last 90 days are about phone numbers, names or medication names.
+- **27 of those 41** come from healthcare or non-English builders.
+- On 500 of Cadence's own healthcare and non-English calls, the current default gets at least one of these wrong on **11% of calls**.
+- Cadence's solutions team raised transcription accuracy as a concern on **6 healthcare deals** last quarter.
+
+A wrong phone number is a missed callback. A wrong medication name is a call a healthcare customer cannot trust. With bundled inference, these errors now count against Cadence, not against a provider the customer picked.
 
 ## What we did in the last 30 days
 
-| What we did | What we found |
+| What we did | What it showed |
 | - | - |
-| Read [3 months] of Discord threads on transcription quality | [N] threads on entity errors, [x%] from healthcare or non-English builders |
-| Spoke with your model ecosystem lead and integration engineer | Where errors show up in your pipeline, and which settings are in use today |
-| Spoke with a product manager and your growth team | Which segments are growing, and where customers drop off |
-| Spoke with your solutions team | [N] deals in the last quarter where transcription accuracy came up |
-| Tested AssemblyAI against your current default on [N] of your own healthcare and non-English calls | Entity error rate: [x%] with the current default, [y%] with AssemblyAI |
+| Read 90 days of Cadence's Discord | Entity errors are the top transcription complaint, mostly from two segments |
+| Spoke with Cadence's model ecosystem lead and integration engineer | Key terms and medical settings are not in use on the default path today |
+| Spoke with a product manager and the growth team | Healthcare and non-English are the fastest-growing segments, and the hardest to keep |
+| Spoke with the solutions team | Accuracy comes up on healthcare deals and they have no tested answer |
+| Ran AssemblyAI and the current default on the same 500 Cadence calls | Calls with an entity error: **11%** with the current default, **5%** with AssemblyAI |
 
 ## Where we can take Cadence
 
-**Days 31–60: AssemblyAI is the default for new healthcare and non-English agents.**
-Nothing else changes. Existing agents and the provider dropdown stay as they are.
+### Days 31–60: half as many entity errors for healthcare and non-English customers
 
-- Target: entity-error complaints from these customers fall by half.
-- Your solutions team sells healthcare deals with a tested accuracy result, and our engineer joins their calls.
+- **Result:** calls with a wrong phone number, name or medication name fall from 11% to 5%. Complaints from these customers fall by half.
+- **How:** AssemblyAI becomes the default for new healthcare and non-English agents, with key terms and Medical Mode switched on. Existing agents and the provider dropdown stay as they are.
 
-**Days 61–90: build on the result.**
+### Days 61–90: 20% more new healthcare and non-English agents each month
 
-- A joint case study on the trial, published by both companies.
-- A hackathon with your growth team for healthcare and non-English builders, to bring new customers into these segments.
-- Lower cost per bundled minute through volume discount tiers and revenue share.
+- **Result:** Cadence wins more of these customers because it can show a tested accuracy number that other platforms cannot.
+- **How:** a joint case study on the trial, a hackathon with Cadence's growth team for healthcare and non-English builders, and our engineer on the solutions team's enterprise calls.
 
-**After day 90: the voice agent platform healthcare and non-English teams choose first.**
-If the first 60 days go as planned, the next step is AssemblyAI as the default for all new agents, so every customer gets the same accuracy from their first call.
+### After day 90: the same accuracy for every Cadence customer
+
+- **Result:** every new agent starts with the accuracy the trial proved, and Cadence's cost per bundled minute falls as volume grows.
+- **How:** AssemblyAI becomes the default for all new agents, with volume discount tiers and revenue share.
 
 ## Others who made this change
 
@@ -51,4 +48,4 @@ If the first 60 days go as planned, the next step is AssemblyAI as the default f
 
 ## Next step
 
-Could we take 30 minutes next week to walk through the test results with your model ecosystem lead and talk about starting on day 31?
+Could we take 30 minutes next week to walk through the test results with Cadence's model ecosystem lead and talk about starting on day 31?

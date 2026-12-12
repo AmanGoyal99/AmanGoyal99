@@ -13,6 +13,8 @@ Aman Goyal
 | | Proposal for Cadence's head of product | [scenario-2/2-proposal-for-head-of-product.md](scenario-2/2-proposal-for-head-of-product.md) |
 | | First outreach message | [scenario-2/3-first-outreach.md](scenario-2/3-first-outreach.md) |
 
+The proposal is written as it would be sent in week 4, after a month of research with Cadence. Cadence is fictional, so the research findings and targets in it (Discord thread counts, the 500-call test, the 11% and 5% error rates, the 6 deals, the 20% target) are illustrative. The customer results from Super, Siro and CallRail are real and linked.
+
 Video walkthrough: *[link]*
 
 ## Run the reference implementation
