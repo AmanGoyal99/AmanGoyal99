@@ -1,22 +1,37 @@
-# Cadence: 90-day plan to become the default STT
+# Cadence: 90-day plan
 
-**Where we are:** 12% of Cadence's STT minutes (about 40K hours a month). Deepgram has 70% because it is the default, and nobody has revisited that.
+## Vision
 
-**Why I think this works:** I have been Cadence's customer. I built a voice agent on a platform like Cadence, stayed on the default speech-to-text provider because it was the default and fit the budget, and my agent misheard street names and numbers on phone audio. Nobody showed me evidence that another provider would do better on my calls. That is the gap this plan closes.
+In 90 days, AssemblyAI is the default speech-to-text for new agents in Cadence's bundle. We start with healthcare and non-English customers, where Cadence is growing and where transcription errors cost the most.
 
-**The rule I hold myself to:** every conversation is about Cadence's growth. I only bring up AssemblyAI usage where it helps Cadence grow.
+## Where we stand
 
-**Why the solutions team comes before the head of product:** they hear customer objections on every enterprise deal and already recommend a provider. If they tell the head of product the same thing my eval shows, the proposal arrives with support from inside Cadence.
+| | Share of Cadence's STT minutes | Hours a month |
+| - | - | - |
+| Deepgram (default since launch) | 70% | about 233K |
+| AssemblyAI (one of five options) | 12% | about 40K |
+| All providers | 100% | about 333K |
 
-**The bet:** Cadence's customers complain that agents get phone numbers, names and medication names wrong, and Cadence now pays for STT itself through bundled inference. I listen first, prove on Cadence's own calls that we fix that complaint, test it as the default on the customers it hurts most, and use that result to ask for the default everywhere.
+Cadence has about 2,000 paying customers and has just launched bundled inference, where the default provider carries most of the volume.
 
-| | Days 1–30: listen and prove | Days 31–60: test where it hurts most | Days 61–90: become the default |
+## What it is worth
+
+| | Share | Hours a month | Revenue a month at list price |
 | - | - | - | - |
-| **Who I engage** | 1. Model ecosystem lead (existing contact, my first message). 2. Integration engineer (existing contact). 3. A product manager on voice or bundled inference. 4. Solutions team lead. | Head of product, introduced by the people above. Solutions team. | Head of product, Cadence marketing, Cadence's developer community. |
-| **What I ask for** | A sample of calls where agents got entities wrong, or access to their eval harness. Agreement up front on what counts as a win. From the solutions team: which enterprise deals stall on transcription quality, and why they recommend the provider they do. An introduction to the head of product, once all three groups have been heard. | A 30-day test: AssemblyAI as the default for **new** healthcare and non-English agents. The solutions team recommends us on those deals. | AssemblyAI as the default for all new agents in the bundle, backed by the test result. Deepgram stays in the dropdown. |
-| **What I offer** | I do the eval work myself. A tuned configuration for their integration (key terms, Medical Mode, language settings). Early access to upcoming models, so Cadence can launch them the same day we do. | Volume discount tiers tied to our share of bundled minutes, plus revenue share. A one-page "when to recommend AssemblyAI" guide, and me on their enterprise calls. | A joint hackathon for healthcare and non-English builders. A case study. A six-month roadmap: next domains, co-marketing, same-day model launches. |
-| **How I know it's working** | Eval finished with a result both sides accept. Engineering, product and solutions have each told me what they need. Meeting with head of product booked by day 35. | Test live by day 45. Entity-error complaints in the Discord falling for test customers. Test customers keep AssemblyAI instead of switching back. Solutions team names us on at least 3 deals. Share of minutes at 18%. | Default decision made. Share of minutes at 25% (about 83K hours a month, double today), 30% if the default covers all new agents by day 75. Direct feedback from hackathon builders. |
+| Today | 12% | 40K | $18K |
+| Day 90 target | 25% | 83K | $37K |
+| Where the default sits today | 70% | 233K | $105K |
 
-**If the eval does not show a clear win,** I do not ask for the default. I take the failures to our research team, narrow the pitch to the segments where we do win, and re-test on the next model release.
+List price is $0.45 an hour, before any partner discount. Our team goal is to double partner revenue in six months. Cadence alone, at the day 90 target, doubles its own contribution.
 
-**Share targets are my own estimates.** I would confirm them against Cadence's bundle volume in the first two weeks.
+## The three phases
+
+| | Days 1–30 | Days 31–60 | Days 61–90 |
+| - | - | - | - |
+| **Goal** | **Evidence strong enough to win a trial.** | **Prove it in production.** | **Default for all new agents.** |
+| **Who** | Model ecosystem lead, integration engineer, a product manager, solutions team, growth team. Head of product in week 4. | Head of product, solutions team, growth team. | Head of product, growth team, marketing, Cadence's developer community. |
+| **What we do** | Test AssemblyAI against Deepgram on Cadence's own healthcare and non-English calls: phone numbers, names, medication names. Learn from solutions and growth which deals and segments are lost to transcription errors. Present the results to the head of product. | Run the trial: AssemblyAI is the default for new healthcare and non-English agents. Review the numbers with Cadence every week. Solutions team recommends AssemblyAI on those deals. | Present the trial results and a six-month roadmap. Run a joint hackathon for healthcare and non-English builders with the growth team. Publish a case study. |
+| **What we offer** | We do the testing. A tuned configuration (key terms, Medical Mode, language settings). Early access to upcoming models. | Volume discount tiers and revenue share, tied to our share of bundled minutes. A one-page guide for the solutions team. Our engineer on their enterprise calls. | Co-marketing budget and support for the hackathon and the case study. Same-day launches of new models. |
+| **Done when** | The head of product agrees to the trial, and it starts on day 31. | Share of minutes reaches 18%. Entity-error complaints in the Discord fall for trial customers. Solutions team recommends us on at least 3 deals. | Cadence makes AssemblyAI the default for all new agents. Share of minutes reaches 25%, and 30% if the switch happens by day 75. |
+
+The trial only starts if the evidence from days 1–30 shows AssemblyAI is better on these calls.
