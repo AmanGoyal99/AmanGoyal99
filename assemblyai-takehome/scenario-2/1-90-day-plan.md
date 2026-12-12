@@ -59,5 +59,5 @@ flowchart LR
 
 - **Who:** head of product, growth team, marketing, Cadence's developer community.
 - **We do:** present the trial results and the six-month proposal for all new agents. Run a joint hackathon for healthcare and non-English builders with the growth team. Publish a case study.
-- **We offer:** co-marketing budget. Same-day launches of new models.
+- **We offer:** co-marketing budget. Early access to upcoming models, so Cadence launches them the day we do and not two weeks later.
 - **Done when:** AssemblyAI stays the default for new healthcare and non-English agents, and Cadence sends us 60K hours a month.

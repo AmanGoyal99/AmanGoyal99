@@ -20,14 +20,46 @@ Three settings at launch: language, key terms, and voice. The full list is in [L
 
 ## How it fits your stack
 
-One STT session and one TTS session per call, both WebSockets, opened when the call starts and closed when it ends.
+One STT session and one TTS session per call. Both are WebSockets, opened when the call starts and closed when it ends. Relay sits in the middle of everything: AssemblyAI never talks to the caller or to your LLM directly.
 
+```mermaid
+sequenceDiagram
+    participant C as Caller
+    participant R as Relay backend
+    participant S as AssemblyAI STT
+    participant L as Your LLM
+    participant T as AssemblyAI TTS
+
+    C->>R: 1. Caller audio
+    R->>S: 2. Audio in 50–100 ms messages
+    S-->>R: 3. Partial transcripts
+    Note over R: 4. Your turn detector ends the turn
+    R->>S: 5. ForceEndpoint
+    S-->>R: 6. Final transcript (Turn, end_of_turn = true)
+    R->>L: 7. Final transcript
+    L-->>R: 8. Reply text
+    R->>T: 9. Reply text (Generate, then Flush)
+    T-->>R: 10. Reply audio
+    R->>C: 11. Reply audio
 ```
-caller audio ──► Relay ──► AssemblyAI STT ──► transcript ──► your LLM
-caller ◄── Relay ◄── AssemblyAI TTS ◄── reply text ◄─────────┘
-              ▲
-   your VAD / turn detector sends ForceEndpoint (end of turn) and Cancel (barge-in)
-```
+
+The same flow as a list, with the exact message names:
+
+| Step | From → to | What is sent |
+| - | - | - |
+| 1 | Caller → Relay | Audio from Twilio or the browser. |
+| 2 | Relay → STT | The same audio, in binary messages of 50–100 ms each. |
+| 3 | STT → Relay | `Turn` messages with `end_of_turn: false`. These are partial transcripts. |
+| 4 | Inside Relay | Your VAD and turn detector decide the caller has finished. |
+| 5 | Relay → STT | `{"type": "ForceEndpoint"}` |
+| 6 | STT → Relay | One `Turn` message with `end_of_turn: true`. This is the final transcript. |
+| 7 | Relay → LLM | The final transcript only, never the partials. |
+| 8 | LLM → Relay | Reply text. |
+| 9 | Relay → TTS | `Generate` with the text, then `Flush`. |
+| 10 | TTS → Relay | Reply audio, as binary messages. |
+| 11 | Relay → Caller | The same audio, back to Twilio or the browser. |
+
+**Barge-in:** if the caller starts speaking during steps 10–11, send `Cancel` to TTS and `clear` to Twilio, then carry on from step 2.
 
 | | Twilio calls (70%) | Browser WebRTC calls (30%) |
 | - | - | - |

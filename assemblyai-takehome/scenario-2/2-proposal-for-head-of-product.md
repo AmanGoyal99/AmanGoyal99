@@ -44,11 +44,12 @@ An agent goes live when the customer moves it from test calls to real calls. Tha
 
 - **Result:** 75% of new healthcare agents go live, up from 62%. On 300 new healthcare agents a month that is 225 live agents, up from 186. At $1,500 a month per live agent, each month adds $58K of monthly revenue that Cadence does not get today.
 - **How:** agents pass their test calls on names and medications the first time. A joint case study and a hackathon with Cadence's growth team bring more healthcare and non-English builders in, and our engineer joins the solutions team's enterprise calls.
+- **Shipping speed:** Cadence ships our new models within two weeks today. With early access, Cadence launches them the day we do, so its customers get each accuracy gain before customers on any other platform.
 
 ### Month 6: about $3.5M a year in new revenue and margin
 
 - **Result:** every new agent on Cadence, in every segment, starts with half the entity errors.
-- **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for all new agents, with volume discount tiers and revenue share.
+- **How:** AssemblyAI-STT-3.7-Realtime-Agent becomes the default for all new agents, with volume discount tiers and revenue share. Early access continues for every model after it, so Cadence is always first to launch.
 
 | Where the $3.5M comes from | A year |
 | - | - |
@@ -62,6 +63,17 @@ An agent goes live when the customer moves it from test calls to real calls. Tha
 | [Super](https://www.assemblyai.com/customers/super), a voice agent platform for real estate | Switched its phone agents to our streaming model for key term accuracy on names, addresses and contact details | About 30% lower STT cost. Integrated in about a day. |
 | [Siro](https://www.assemblyai.com/customers/siro-customer-story), sales coaching | Replaced a legacy STT provider after support tickets built up and customers churned | 90% fewer customer complaints and support tickets |
 | [CallRail](https://www.assemblyai.com/customers/callrail-customer-story), call tracking | Built its call transcription on AssemblyAI | Accuracy up by as much as 23%. Customers using its conversation intelligence product doubled. |
+
+## Platforms that launch our models on day one
+
+Two platforms were live on Universal-3.5 Pro Realtime [the day it launched](https://www.assemblyai.com/blog/universal-3-5-pro-realtime):
+
+| Platform | What they shipped at launch |
+| - | - |
+| Retell AI, a voice agent platform | A high accuracy mode built on the new model, aimed at healthcare and finance, where in their CEO's words "getting a word wrong isn't an option". |
+| LiveKit | The model on LiveKit Inference, with conversation context improving accuracy so users do not have to predefine key terms. |
+
+Cadence ships our models within two weeks of release. With early access, Cadence is on this list for the next model, with a healthcare feature of its own ready on launch day.
 
 ## Next step
 
