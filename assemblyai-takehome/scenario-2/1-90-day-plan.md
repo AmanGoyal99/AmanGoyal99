@@ -14,15 +14,16 @@ In 90 days, AssemblyAI is the default speech-to-text for new agents in Cadence's
 
 Cadence has about 2,000 paying customers and has just launched bundled inference, where the default provider carries most of the volume.
 
-## What it is worth
+## Where we want to go
 
-| | Share | Hours a month | Revenue a month at list price |
+| | Share of Cadence's STT minutes | Hours a month | Revenue a month at list price |
 | - | - | - | - |
 | Today | 12% | 40K | $18K |
-| Day 90 target | 25% | 83K | $37K |
-| Where the default sits today | 70% | 233K | $105K |
+| Day 60, end of the trial | 18% | 60K | $27K |
+| Day 90, default for new agents | 25% | 83K | $37K |
+| Once the default carries what Deepgram carries today | 70% | 233K | $105K |
 
-List price is $0.45 an hour, before any partner discount. Our team goal is to double partner revenue in six months. Cadence alone, at the day 90 target, doubles its own contribution.
+List price is $0.45 an hour, before any partner discount. Our team goal is to double partner revenue in six months. Cadence reaches that for its own account by day 90.
 
 ## The three phases
 
