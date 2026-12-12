@@ -16,14 +16,13 @@ Cadence has about 2,000 paying customers and has just launched bundled inference
 
 ## Where we want to go
 
-| | Share of Cadence's STT minutes | Hours a month | Revenue a month at list price |
+| | Share of Cadence's STT minutes | Hours a month | What has to move to us |
 | - | - | - | - |
-| Today | 12% | 40K | $18K |
-| Day 60, end of the trial | 18% | 60K | $27K |
-| Day 90, default for new agents | 25% | 83K | $37K |
-| Once the default carries what Deepgram carries today | 70% | 233K | $105K |
+| Today | 12% | 40K | |
+| Day 60, end of the trial | 18% | 60K | 20K hours a month, about 1 in 12 of Deepgram's hours |
+| Day 90, default for new agents | 25% | 83K | 43K hours a month, about 1 in 5 of Deepgram's hours |
 
-List price is $0.45 an hour, before any partner discount. Our team goal is to double partner revenue in six months. Cadence reaches that for its own account by day 90.
+The team goal is to double partner revenue in six months. Day 90 doubles the hours Cadence sends us.
 
 ## The three phases
 
