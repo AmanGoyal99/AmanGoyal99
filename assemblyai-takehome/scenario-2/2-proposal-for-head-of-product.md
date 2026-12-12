@@ -26,14 +26,7 @@ Sources: 90 days of Cadence's Discord, 500 of Cadence's healthcare and non-Engli
 
 ## Where we can take Cadence
 
-```mermaid
-%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#2563eb"}}}}%%
-xychart-beta
-    title "New healthcare agents that go live"
-    x-axis ["Today", "Day 60", "Day 90"]
-    y-axis "% of agents created" 50 --> 80
-    line [62, 68, 75]
-```
+![New healthcare agents that go live: 62% today, 68% at day 60, 75% at day 90](go-live-journey.svg)
 
 ```mermaid
 flowchart LR
