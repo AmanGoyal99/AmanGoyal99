@@ -32,8 +32,8 @@ Your default STT provider was chosen at launch and has not been reviewed since. 
 
 **4. Help selling**
 
-- Early access to upcoming models, so Cadence can launch with them.
-- Co-marketing: a joint case study and launch announcement.
+- Early access to upcoming models, so Cadence can launch them the same day we do.
+- Co-marketing: a joint case study, a launch announcement, and a joint hackathon for builders in healthcare and non-English markets.
 - A named engineer (me) for your solutions team on enterprise deals.
 
 ## The test
@@ -43,7 +43,7 @@ Your default STT provider was chosen at launch and has not been reviewed since. 
 | **Scope** | New agents in healthcare and non-English markets get AssemblyAI as the default. Everything else stays as it is. |
 | **Length** | 30 days. |
 | **Bar to pass** | Entity-error complaints and support tickets from test customers are lower than the comparison group, with no increase in response latency or provider switching. We agree the exact numbers before starting. |
-| **If it passes** | AssemblyAI becomes the default for all new agents in the bundle. |
+| **If it passes** | AssemblyAI becomes the default for all new agents in the bundle, and we agree a six-month roadmap for the next domains to win together. |
 | **If it fails** | You switch the default back the same day. We share what we learned. |
 
 ## What I need from you
