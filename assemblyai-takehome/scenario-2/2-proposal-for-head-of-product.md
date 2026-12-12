@@ -44,6 +44,7 @@ An agent goes live when the customer moves it from test calls to real calls. Tha
 
 - **Result:** 75% of new healthcare agents go live, up from 62%. On 300 new healthcare agents a month that is 225 live agents, up from 186. At $1,500 a month per live agent, each month adds $58K of monthly revenue that Cadence does not get today.
 - **How:** agents pass their test calls on names and medications the first time. A joint case study and a hackathon with Cadence's growth team bring more healthcare and non-English builders in, and our engineer joins the solutions team's enterprise calls.
+- **Reach:** I share the trial results and the case study with my own audience of more than 25,000 founders and tech professionals, many of them startups choosing a voice agent platform.
 - **Shipping speed:** Cadence ships our new models within two weeks today. With early access, Cadence launches them the day we do, so its customers get each accuracy gain before customers on any other platform.
 
 ### Month 6: about $3.5M a year in new revenue and margin
