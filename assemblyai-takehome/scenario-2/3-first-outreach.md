@@ -2,7 +2,7 @@
 
 **To:** Cadence's model ecosystem lead.
 
-**Why them:** they are an existing contact, they own provider relationships, and they are the credible person to introduce me to the head of product. Going to the head of product cold, with no evidence, would waste the one first impression I get.
+**Why them:** they are an existing contact, they own provider relationships, and they can give me access to Cadence's calls for the comparison against Deepgram. That evidence is what I take to the head of product in week 4.
 
 ---
 
