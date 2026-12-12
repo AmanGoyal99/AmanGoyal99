@@ -1,40 +1,45 @@
-# Proposal: make AssemblyAI the default speech-to-text in Cadence's bundle
+# Growing Cadence faster in healthcare and non-English markets
 
 **For:** Cadence's head of product
-**Ask:** a 30-day test with AssemblyAI as the default for new healthcare and non-English agents, then the default for all new agents if it meets the bar below.
+**From:** Aman Goyal, AssemblyAI
+**Sent:** week 4, after the research below
 
-## Why revisit the default now
+*Figures in [brackets] come from the days 1–30 work with Cadence's team and are filled in before this is sent.*
 
-Your default STT provider was chosen at launch and has not been reviewed since. Three things have changed:
+## The problem today
 
-1. **Your customers are telling you what is wrong.** The recurring complaint in your Discord is agents getting phone numbers, names and medication names wrong. Those are the words a call exists to capture.
-2. **Your growth is in healthcare and non-English markets,** where those errors cost the most.
-3. **With bundled inference, STT is now your cost and your quality.** The default provider carries most of the bundle's volume, so this one setting drives both your margin and your customers' first impression.
+Healthcare and non-English customers are your fastest-growing segments, and they are the ones hit hardest by transcription errors.
 
-## What Cadence gets
+- The most repeated complaint in your Discord is agents getting phone numbers, names and medication names wrong.
+- A wrong phone number means a missed callback. A wrong medication name means a call a healthcare customer cannot trust.
+- With bundled inference, these errors are now Cadence's quality problem, not the customer's choice of provider.
 
-**1. Fewer errors on the things your customers complain about**
+## What we did in the last 30 days
 
-- On your own calls: *[result of the eval run with your model ecosystem team in days 1–30 goes here: entity error rate on phone numbers, names and medication names, AssemblyAI versus your current default, on the same audio.]*
-- Phone numbers and IDs: the model keeps a turn open while a caller reads a number out in chunks, so the number arrives whole. Our published missed-entity rate on phone numbers is 1.7%.
-- Medication names: Medical Mode is built for generic and brand-name medications, and we sign a BAA for PHI.
-- Non-English: 32 languages, including callers who switch language mid-sentence, with no configuration.
+| What we did | What we found |
+| - | - |
+| Read [3 months] of Discord threads on transcription quality | [N] threads on entity errors, [x%] from healthcare or non-English builders |
+| Spoke with your model ecosystem lead and integration engineer | Where errors show up in your pipeline, and which settings are in use today |
+| Spoke with a product manager and your growth team | Which segments are growing, and where customers drop off |
+| Spoke with your solutions team | [N] deals in the last quarter where transcription accuracy came up |
+| Tested AssemblyAI against your current default on [N] of your own healthcare and non-English calls | Entity error rate: [x%] with the current default, [y%] with AssemblyAI |
 
-**2. A better margin on every bundled minute**
+## Where we can take Cadence
 
-- Volume discount tiers tied to the share of bundled minutes we carry. The more of the bundle we serve, the lower your cost per hour.
-- Revenue share on bundled usage.
+**Days 31–60: AssemblyAI is the default for new healthcare and non-English agents.**
+Nothing else changes. Existing agents and the provider dropdown stay as they are.
 
-**3. Almost no engineering work, and no lock-in**
+- Target: entity-error complaints from these customers fall by half.
+- Your solutions team sells healthcare deals with a tested accuracy result, and our engineer joins their calls.
 
-- We have been integrated for two years and your team ships our new models within two weeks.
-- Changing the default is a configuration change. Deepgram and the other providers stay in the dropdown, and existing agents are untouched.
+**Days 61–90: build on the result.**
 
-**4. Help selling**
+- A joint case study on the trial, published by both companies.
+- A hackathon with your growth team for healthcare and non-English builders, to bring new customers into these segments.
+- Lower cost per bundled minute through volume discount tiers and revenue share.
 
-- Early access to upcoming models, so Cadence can launch them the same day we do.
-- Co-marketing: a joint case study, a launch announcement, and a joint hackathon for builders in healthcare and non-English markets.
-- A named engineer (me) for your solutions team on enterprise deals.
+**After day 90: the voice agent platform healthcare and non-English teams choose first.**
+If the first 60 days go as planned, the next step is AssemblyAI as the default for all new agents, so every customer gets the same accuracy from their first call.
 
 ## Others who made this change
 
@@ -44,16 +49,6 @@ Your default STT provider was chosen at launch and has not been reviewed since. 
 | [Siro](https://www.assemblyai.com/customers/siro-customer-story), sales coaching | Replaced a legacy STT provider after support tickets built up and customers churned | 90% fewer customer complaints and support tickets |
 | [CallRail](https://www.assemblyai.com/customers/callrail-customer-story), call tracking | Built its call transcription on AssemblyAI | Accuracy up by as much as 23%. Customers using its conversation intelligence product doubled. |
 
-## The test
+## Next step
 
-| | |
-| - | - |
-| **Scope** | New agents in healthcare and non-English markets get AssemblyAI as the default. Everything else stays as it is. |
-| **Length** | 30 days. |
-| **Bar to pass** | Entity-error complaints and support tickets from test customers are lower than the comparison group, with no increase in response latency or provider switching. We agree the exact numbers before starting. |
-| **If it passes** | AssemblyAI becomes the default for all new agents in the bundle, and we agree a six-month roadmap for the next domains to win together. |
-| **If it fails** | You switch the default back the same day. We share what we learned. |
-
-## What I need from you
-
-A decision on running the test, and one person on your team to agree the pass bar with me.
+Could we take 30 minutes next week to walk through the test results with your model ecosystem lead and talk about starting on day 31?
