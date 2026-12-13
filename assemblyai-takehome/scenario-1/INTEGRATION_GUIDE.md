@@ -131,7 +131,7 @@ I build and run a production voice agent that takes inbound calls. These three c
 | - | - |
 | **A 300 ms end-of-turn timer dropped one-word answers** like a quick "hello". | Check your turn detector against short answers before launch. |
 | **A dash in a script made two phrases run together when spoken.** It was live for five days, because the tests checked the written text. | Test what the caller hears, not the text you sent. Listen to every scripted line once. |
-| **A fixed key term list did not fix misheard addresses.** Filling the list for each call from the caller's own record did. | Let customers fill key terms per call from their own data. |
+| **Addresses were misheard.** What fixed it was building the key term list for each call from the street, city and property name on file for that caller. | Let customers fill key terms per call from their own data. |
 
 ## Reference
 
