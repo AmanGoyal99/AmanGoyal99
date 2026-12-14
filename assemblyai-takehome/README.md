@@ -13,11 +13,10 @@
 </p>
 
 <p align="center">
-  <!-- Replace the # below with the video link -->
-  <a href="#"><img src="assets/demo-video-placeholder.svg" alt="Demo video: 10-minute walkthrough" width="640"></a>
+  <a href="https://drive.google.com/file/d/1gT7D3TYBjEBbnbnYIAPYmKKo3jU71IYT/view?usp=sharing"><img src="assets/demo-video-placeholder.svg" alt="Demo video: 10-minute walkthrough" width="640"></a>
 </p>
 
-<p align="center"><b>Demo video:</b> <i>link to be added</i></p>
+<p align="center"><b><a href="https://drive.google.com/file/d/1gT7D3TYBjEBbnbnYIAPYmKKo3jU71IYT/view?usp=sharing">▶ Watch the demo video</a></b> (10 minutes, with subtitles)</p>
 
 ## What's here
 
